@@ -104,7 +104,13 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a53x/proprietary/vendor_ramdisk/vendor/firmware/gt9895_a53x.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/vendor/firmware/gt9895_a53x.bin
 
 PRODUCT_PACKAGES += \
-    lib_SoundBooster_ver1100
+    lib_SoundBooster_ver1100 \
+    libbauthserver \
+    libbauthtzcommon \
+    libegis_fp_normal_sensor_test \
+    libgf_in_system_lib \
+    libqfp_sensortest \
+    libsynaFpSensorTestNwd
 
 PRODUCT_COPY_FILES += \
     vendor/samsung/a53x/proprietary/vendor/etc/SoundBoosterParam.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SoundBoosterParam.txt \
@@ -145,9 +151,3 @@ PRODUCT_PACKAGES += \
     libsec2lsi_conversion \
     libswlme \
     libswdap
-
-PRODUCT_PACKAGES += \
-    libbauthserver \
-    libbauthtzcommon \
-    libegis_fp_normal_sensor_test \
-    libgf_in_system_lib
