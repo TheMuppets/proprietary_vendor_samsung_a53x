@@ -36,6 +36,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a53x/proprietary/vendor/firmware/SM-A536N/mfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/SM-A536N/mfc_fw.bin \
     vendor/samsung/a53x/proprietary/vendor/firmware/SM-A536N/os.checked.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/SM-A536N/os.checked.bin \
     vendor/samsung/a53x/proprietary/vendor/firmware/SM-A536N/vts.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/SM-A536N/vts.bin \
+    vendor/samsung/a53x/proprietary/vendor/firmware/dax_param.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/dax_param.bin \
     vendor/samsung/a53x/proprietary/vendor/firmware/dual_cal_wide_sub.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/dual_cal_wide_sub.bin \
     vendor/samsung/a53x/proprietary/vendor/firmware/gt9895_a53x.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gt9895_a53x.bin \
     vendor/samsung/a53x/proprietary/vendor/firmware/is_fw_mcu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/is_fw_mcu.bin \
